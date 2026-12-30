@@ -1,11 +1,4 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adityajkate/prompt-generator-agent/master/.github/banner-dark.svg">
-    <img src="https://raw.githubusercontent.com/adityajkate/prompt-generator-agent/master/.github/banner-light.svg" width="100%" height="auto" alt="Prompt Generator">
-  </picture>
-</p>
-
-<p align="center">
   <a href="https://prompt-generator-agent.vercel.app">prompt-generator-agent.vercel.app</a>
 </p>
 
